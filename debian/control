@@ -1,0 +1,16 @@
+Source: colormap-shaders
+Section: libdevel
+Priority: optional
+Maintainer: chrisalex82 <pro.chrisalex@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/kbinani/colormap-shaders
+Rules-Requires-Root: no
+
+Package: libcolourmap-shaders-dev
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}
+Description: Header-only, a collection of shaders to draw color map
+ C++ header-only library by kbinani for shaders to draw color maps
+ for altitudes for example.

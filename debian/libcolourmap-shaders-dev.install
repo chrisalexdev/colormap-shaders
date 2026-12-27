@@ -1,0 +1,4 @@
+include/* usr/include/
+include usr/share/colourmap-shaders/
+shaders usr/share/colourmap-shaders/
+
